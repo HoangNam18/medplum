@@ -82,7 +82,7 @@ curl 'https://api.medplum.com/fhir/R4/Project/$init' \
   -X POST \
   -H "Content-Type: application/fhir+json" \
   -H "Authorization: Bearer MY_ACCESS_TOKEN" \
-  -d '{"resourceType":"Parameters", "parameter":[ {"name":"name", "valueString":"Test Project"}, \
+  -d '{"resourceType":"Parameters", "parameter":[ {"name":"name", "valueString":"Test Project"},
     {"name":"owner", "valueReference": {"reference": "User/cb5bb36b-fcfa-4c07-8da1-5f3afd8d261d" } } ]}'
 ```
 

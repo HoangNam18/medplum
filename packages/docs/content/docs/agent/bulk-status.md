@@ -139,7 +139,7 @@ Example response:
                     "text": "Something weird happened when getting the status"
                   }
                 }
-              ],
+              ]
             }
           }
         ]

@@ -135,7 +135,7 @@ The operation returns the ConceptMap resource that was imported into.
   "resourceType": "ConceptMap",
   "id": "my-concept-map",
   "url": "http://example.org/ConceptMap/my-mappings",
-  "status": "active",
+  "status": "active"
 }
 ```
 

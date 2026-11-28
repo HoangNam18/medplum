@@ -58,7 +58,8 @@ curl https://api.medplum.com/admin/projects/:projectId/bot \
   "description": "Hello world",
   "accessPolicy": {
     "reference": "AccessPolicy/:access-policy-id"
-  }'
+  }
+}'
 ```
 
   {{< /tab >}}

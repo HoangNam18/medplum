@@ -50,7 +50,7 @@ medplum post admin/projects/:projectId/client \
 '{
   "name": "Hello World Client",
   "description": "Client App for Medplum Hello World",
-  "redirectUri": "https://example.com/redirect"
+  "redirectUri": "https://example.com/redirect",
   "accessPolicy": {
     "reference": "AccessPolicy/access-policy-id"
   }
@@ -67,10 +67,11 @@ curl https://api.medplum.com/admin/projects/:projectId/client \
   -d '{
   "name": "Hello World Client",
   "description": "Hello world",
-  "redirectUri": "https://example.com/redirect"
+  "redirectUri": "https://example.com/redirect",
   "accessPolicy": {
     "reference": "AccessPolicy/:access-policy-id"
-  }'
+  }
+}'
 ```
 
   {{< /tab >}}

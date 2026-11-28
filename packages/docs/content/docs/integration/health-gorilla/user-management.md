@@ -43,7 +43,7 @@ curl -X POST "https://api.medplum.com/fhir/R4/Bot/$execute?identifier=https://ww
       {
         "name": "practitioner",
         "valueReference": {
-          "reference": "Practitioner/{id}" // Reference to the practitioner to sync
+          "reference": "Practitioner/{id}"
         }
       }
     ]

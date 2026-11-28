@@ -121,7 +121,7 @@ Example outcome:
           "display": "Follitropin Qn"
         }}
       ]
-    }
+    },
     {
       "name": "match",
       "part": [

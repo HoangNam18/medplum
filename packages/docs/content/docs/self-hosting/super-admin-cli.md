@@ -184,11 +184,11 @@ The $clone operation to clone a project has a limit of cloning `1000` resources 
 You can now add users to the new project using the admin invite endpoint to invite a user. The invite endpoint will use an existing User if one already exists with the specified email address. Otherwise, a new User will be created.
 
 ```bash
-medplum post admin/projects/cabd683a-dc09-492f-a513-416c6f3c16bd/invite '{ \
-    "resourceType": "Practitioner", \
-    "firstName": "Bob", \
-    "lastName": "Jones", \
-    "email": "bob@example.com" \
+medplum post admin/projects/cabd683a-dc09-492f-a513-416c6f3c16bd/invite '{
+    "resourceType": "Practitioner",
+    "firstName": "Bob",
+    "lastName": "Jones",
+    "email": "bob@example.com"
 }'
 ```
 
